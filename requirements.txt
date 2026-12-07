@@ -1,0 +1,4 @@
+requests
+gradio
+python-dotenv
+pillow
