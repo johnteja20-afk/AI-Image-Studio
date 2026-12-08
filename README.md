@@ -4,85 +4,86 @@
 
 AI Image Studio is a Generative AI application that creates images from text descriptions using the Stability AI API.
 
-Users can enter a text prompt, choose an image style, provide a negative prompt, and select an aspect ratio to generate images.
+Users can enter a text prompt, enhance it, customize the enhanced prompt, select an image style and aspect ratio, and generate images through an interactive Gradio interface.
 
 ## Features
 
-- Text-to-image generation
-- Negative prompt support
-- Multiple image styles
-- Multiple aspect ratios
-- Image gallery
-- Generation history
-- Interactive Gradio interface
-- Cloud-based image generation using Stability AI
+- Text-to-Image Generation
+- Prompt Enhancement
+- Editable Enhanced Prompts
+- Negative Prompt Support
+- Multiple Image Styles
+- Multiple Aspect Ratios
+- Automatic Image Saving
+- Image Gallery
+- Generation History
 
 ## Technologies Used
 
 - Python
+- Generative AI
 - Stability AI API
 - Gradio
 - Requests
 - Python-dotenv
 - JSON
-- Pillow
 
 ## Project Structure
 
 ```text
-AI-Image-Studio/
-├── app.py
-├── requirements.txt
-├── README.md
+AI Image Studio/
+│
+├── generated_images/
+├── .env
 ├── .gitignore
-└── history.json
+├── app.py
+├── history.json
+├── requirements.txt
+└── README.md
 ```
 
-## Installation
+## Installation and Setup
 
-1. Clone this repository:
-
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
-
-2. Navigate into the project:
+### 1. Clone the repository
 
 ```bash
+git clone https://github.com/johnteja20-afk/AI-Image-Studio.git
 cd AI-Image-Studio
 ```
 
-3. Create a virtual environment:
+### 2. Create a virtual environment
 
 ```bash
 py -3.12 -m venv .venv
 ```
 
-4. Activate it:
+### 3. Activate the environment
+
+Windows PowerShell:
 
 ```powershell
 .\.venv\Scripts\Activate.ps1
 ```
 
-5. Install dependencies:
+### 4. Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## API Configuration
+### 5. Configure the API key
 
-Create a `.env` file in the project directory:
+Create a `.env` file in the project folder:
 
 ```text
-STABILITY_API_KEY=your_api_key_here
+STABILITY_API_KEY=your_actual_api_key
 ```
 
-Get your API key from the Stability AI platform.
+Replace the placeholder with your own Stability AI API key.
 
-Never upload your `.env` file to GitHub.
+Never upload your API key to GitHub.
 
-## Run the Application
+### 6. Run the application
 
 ```bash
 python app.py
@@ -90,26 +91,34 @@ python app.py
 
 Open the local Gradio URL displayed in the terminal.
 
-## Concepts Learned
+## How It Works
+
+1. The user enters an image description.
+2. Python enhances the prompt using predefined instructions.
+3. The user can edit the enhanced prompt.
+4. The application sends the prompt to the Stability AI API.
+5. The API generates an image.
+6. Python saves the generated image.
+7. The application updates the image gallery and generation history.
+
+## GenAI Concepts Demonstrated
 
 - Generative AI
-- Diffusion Models
-- Text Conditioning
+- Text-to-Image Generation
 - Prompt Engineering
 - Negative Prompting
+- Model Inference
 - API Integration
-- Environment Variables
-- Image Processing
-- Gradio Application Development
+- Interactive AI Applications
 
 ## Future Improvements
 
+- LLM-based prompt enhancement
 - Download generated images
-- Add image-generation settings
-- Add more image styles
-- Improve generation history
-- Add image-to-image generation
+- More image-generation controls
+- Improved image gallery management
+- Deployment as a public web application
 
 ## Author
 
-Developed as a practical Generative AI learning project.
+Developed as a practical Generative AI learning project using Python and Stability AI.
